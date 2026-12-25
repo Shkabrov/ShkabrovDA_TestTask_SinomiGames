@@ -1,0 +1,227 @@
+Key,Description,standard,english
+SAY.Flowchart.18. ,,"Говорят, тишина лечит.",They say silence heals.
+SAY.Flowchart.23. ,,Но это ложь.,But that’s a lie.
+SAY.Flowchart.22. ,,"Тишина — это лишь пауза перед тем, как чужие голоса снова ворвутся в твою голову.",Silence is just the pause before other people’s voices break into your head again.
+SAY.Flowchart.21. ,,И сейчас я слышу только эхо собственных ошибок.,"And right now, all I hear is the echo of my own mistakes."
+SAY.Flowchart.20. ,,"Мы привыкли думать, что знаем правду. Что видим лица людей насквозь.",We like to think we know the truth. That we can see right through people.
+SAY.Flowchart.24. ,,"Пока однажды не осознаём: те, кого мы ищем, и те, кто ищет нас — давно поменялись местами.","Until one day we realize: those we are hunting, and those hunting us, have long since traded places."
+SAY.Flowchart.19. ,,Остаётся только один вопрос. Кто из нас теперь дичь?,Only one question remains. Which one of us is the prey now?
+SAY.Flowchart.48.Хлоя,,{i}…{/i},{i}…{/i}
+SAY.Flowchart.53.Хлоя,,"{i}Я пришла в себя от того, что кто-то кричал.{/i}",{i}I came to at the sound of someone screaming.{/i}
+SAY.Flowchart.58.Хлоя,,"{i}Не сразу поняла, где я. Белый потолок, лампа, запах спирта.{/i}","{i}It took me a moment to realize where I was. White ceiling, harsh lamp, the smell of rubbing alcohol.{/i}"
+SAY.Flowchart.60.Хлоя,,"{i}Медпункт! Только вот я не помню, как здесь оказалась…{/i}",{i}The infirmary! Except I don't remember how I got here…{/i}
+SAY.Flowchart.65.Хлоя,,{i}…{/i},{i}…{/i}
+SAY.Flowchart.70. ,,"Из дальнего угла медпункта звучал голос мужчины — возмущённый, надтреснутый от напряжения.","From the far corner of the infirmary came a man's voice—indignant, cracked with tension."
+SAY.Flowchart.71. ,,Хлоя подошла ближе и увидела его… ,Chloe stepped closer and saw him…
+SAY.Flowchart.74. ,,"Доктора. Пристёгнутого к кушетке ремнями, с растрёпанными волосами и злыми глазами.","The doctor. Strapped to an examination table, his hair disheveled and his eyes blazing with anger."
+SAY.Flowchart.77.Хлоя,,{i}Доктор из исследовательского отдела Оазиса! Я знала его!{/i},{i}A doctor from Oasis's research division! I knew him!{/i}
+SAY.Flowchart.78.Хлоя,,{i}Передо мной — не Фанатик. Не тот взгляд. Не та тень в голосе. Не тот холод под кожей.{/i},{i}This wasn't the Fanatic. Not that gaze. Not that shadow in his voice. Not that chill under the skin.{/i}
+SAY.Flowchart.79.Хлоя,,{i}Просто не тот человек. И всё.{/i},{i}Just the wrong man. That’s all.{/i}
+SAY.Flowchart.83.Хлоя,,{i}Ошибочный заложник. Неловкое совпадение.{/i},{i}A hostage taken by mistake. An awkward coincidence.{/i}
+SAY.Flowchart.80.Доктор,,Это нонсенс. Развяжите меня сейчас же! ,This is absurd. Untie me right now!
+SAY.Flowchart.86.Хлоя,,"{i}Я стояла, прижав руки к себе, будто защищаясь от холода, который уже не имел отношения к температуре.{/i}","{i}I stood there, wrapping my arms around myself as if guarding against a chill that had nothing to do with the temperature.{/i}"
+SAY.Flowchart.87.Хлоя,,"{i}Я не понимала, что здесь происходит! Кто его связал? И почему он смотрит на меня так, будто это сделала я!{/i}",{i}I didn't understand what was going on! Who tied him up? And why was he looking at me as if I had done it!{/i}
+MENU.Flowchart.95,Выбор,Что мне делать?,What should I do?
+MENU.Flowchart.88,Выбор,Освободить,Free him
+MENU.Flowchart.91,Выбор,Оставить связанным,Leave him tied up
+SAY.Flowchart.109.Хлоя,,{i}Я отшатнулась.{/i},{i}I recoiled.{/i}
+SAY.Flowchart.103.Доктор,,"Ты! Ты заодно с ними, да? Смотришь? Довольна? ","You! You're in league with them, aren't you? Just watching? Satisfied? "
+SAY.Flowchart.94.Хлоя,,Я… я не… ,I… I didn't…
+SAY.Flowchart.111.Хлоя,,"{i}Слова не шли. В голове было пусто и гулко, как в чужом доме.{/i}","{i}The words wouldn't come. My head felt empty and hollow, like a stranger's house.{/i}"
+SAY.Flowchart.115.Доктор,,"Развяжи меня! Слышишь?! Или позови кого-нибудь! Ты вообще понимаешь, где находишься?! ",Untie me! Do you hear me?! Or go get someone! Do you even realize where you are?! 
+SAY.Flowchart.118.Хлоя,,{i}Не понимала. И именно поэтому не стала развязывать — вдруг он опасен? Вдруг это ловушка? Я просто не знала.{/i} ,{i}I didn't. And that's precisely why I didn't untie him—what if he was dangerous? What if it was a trap? I simply didn't know.{/i}
+SAY.Flowchart.121.Хлоя,,"{i}Его крик становился громче, злее, и что-то во мне сломалось — не выдержало. Я попятилась к двери.{/i}","{i}His shouting grew louder, angrier, and something inside me snapped—I couldn't take it anymore. I backed toward the door.{/i}"
+SAY.Flowchart.119.Хлоя,,Простите…,I'm sorry…
+SAY.Flowchart.122.Хлоя,,{i}И выбежала.{/i},{i}And ran out.{/i}
+SAY.Flowchart.125. ,,"Дверь медпункта захлопнулась за спиной, отсекая крик. ","The infirmary door slammed shut behind her, cutting off his screams. "
+SAY.Flowchart.93.Хлоя,,{i}Я сделала шаг вперед.{/i} ,{i}I took a step forward.{/i}
+SAY.Flowchart.133.Хлоя,,"{i}Внутри всё сжалось от страха, но я не могла просто смотреть на человека в ремнях.{/i}","{i}Everything inside me tightened with fear, yet I couldn't just stand there watching a man strapped down.{/i}"
+SAY.Flowchart.131.Хлоя,,{i}Дрожащими руками я потянулась к застежкам.{/i},"{i}With trembling hands, I reached for the buckles.{/i}"
+SAY.Flowchart.136. ,,"Ремень, стягивающий запястья, поддался. ",The strap binding his wrists gave way. 
+SAY.Flowchart.137. ,,И в ту же секунду всё пошло не так…,"And in that very second, everything went wrong…"
+SAY.Flowchart.143.Доктор,,Ты! Это ты меня связала! Ты заодно с этими уродами!,You! You're the one who tied me up! You're working with those freaks!
+SAY.Flowchart.146. ,,"Он рванул вперед. Пальцы вцепились Хлое в волосы, с силой дергая назад.","He lunged forward. His fingers tangled in Chloe's hair, yanking her backward with force."
+SAY.Flowchart.149.Хлоя,,А-а-а! Отпустите!,Aaaah! Let go of me!
+SAY.Flowchart.150.Хлоя,,"{i}Я попыталась вырваться, но он был сильнее. {/i}","{i}I tried to break free, but he was stronger. {/i}"
+SAY.Flowchart.162.Хлоя,,"{i}Он продолжал кричать, брызгая слюной, что-то про заговор и предательство.{/i}","{i}He kept screaming, spitting as he ranted about some conspiracy and betrayal.{/i}"
+SAY.Flowchart.233. ,,"Хлоя дернулась назад, насколько хватило сил, и со всей силы ударила его ногой.",Chloe jerked backward with all her strength and kicked him as hard as she could.
+SAY.Flowchart.219. ,,Каблук попал прямо по колену.,Her heel struck squarely against his knee.
+SAY.Flowchart.223.Доктор,,Да как ты смеешь!,How dare you!
+SAY.Flowchart.226.Хлоя,,"{i}Хватка на моих волосах мгновенно ослабла. Он схватился за ушибленную ногу, согнувшись пополам.{/i}","{i}His grip on my hair loosened instantly. He grabbed his injured leg, doubling over.{/i}"
+SAY.Flowchart.227.Хлоя,,"{i}Я не стала ждать, пока он опомнится. Рванула к двери, едва не споткнувшись о штатив капельницы.{/i}","{i}I didn't wait for him to recover. I bolted for the door, nearly tripping over an IV stand.{/i}"
+SAY.Flowchart.159. ,,Дверь медпункта с грохотом захлопнулась за спиной.\n,The infirmary door crashed shut behind her.\n
+SAY.Flowchart.160. ,,{i}Хлоя попыталась дотянуться до стойки.{/i},{i}Chloe tried to reach for the counter.{/i}
+SAY.Flowchart.238. ,,{i}Пальцы наткнулись на холодный металл. Лоток с инструментами.{/i},{i}Her fingers brushed against cold metal. An instrument tray.{/i}
+SAY.Flowchart.241. ,,"{i}Она схватила его и, не целясь, со всей силы опустила на голову доктора.{/i}","{i}She grabbed it and, without aiming, brought it down with all her might onto the doctor's head.{/i}"
+SAY.Flowchart.239. ,,Раздался сдавленный хрип… Хватка на волосах разжалась. ,A choked gasp escaped him… His grip on her hair went slack.
+SAY.Flowchart.244. ,,Доктор обмяк и сполз по операционному столу на пол.,The doctor went limp and slid down the operating table onto the floor.
+SAY.Flowchart.247.Хлоя,,{i}Тишина. Только мое рваное дыхание и биение сердца.{/i},{i}Silence. Nothing but my ragged breathing and pounding heart.{/i}
+SAY.Flowchart.250.Хлоя,,Что я… Что я наделала!,What have I… What have I done!
+SAY.Flowchart.251.Хлоя,,"{i}Я попятилась, не сводя с него глаз. Он не двигался.{/i}","{i}I backed away, never taking my eyes off him. He didn't move.{/i}"
+SAY.Flowchart.256.Хлоя,,"{i}Я не помню, как выбежала.{/i}",{i}I don't remember how I ran out.{/i}
+SAY.Flowchart.257.Хлоя,,"{i}Помню только, как дверь медпункта захлопнулась за спиной, отсекая этот запах спирта и ужаса.{/i}","{i}All I remember is the infirmary door slamming shut behind me, shutting out that stench of alcohol and horror.{/i}"
+SAY.Flowchart.161.Хлоя,,{i}Я не успела ничего сделать...{/i},{i}I didn't react in time...{/i}
+SAY.Flowchart.173. ,,"Пальцы доктора вцепились в волосы Хлои, и он с силой толкнул её назад.","The doctor's fingers dug into Chloe's hair, and he shoved her backward with brutal force."
+SAY.Flowchart.166. ,,Она ударилась виском о край металлического операционного стола.,Her temple struck the edge of the metal operating table.
+SAY.Flowchart.174. ,,Висок пронзила резкая боль.,A sharp pain pierced her temple.
+SAY.Flowchart.176. ,,Перед глазами всё окрасилось в красный.,Everything before her eyes bled into red.
+SAY.Flowchart.178. ,,И всё поглотила темнота….,And darkness swallowed everything….
+MENU.Flowchart.198,Возврат,Плохая концовка: Таймаут,Bad Ending: Timeout
+MENU.Flowchart.199,Выбор,Продолжить с контрольной точки,Continue from checkpoint
+MENU.Flowchart.192,Выбор,Надо что-то делать! ,I have to do something!
+MENU.Flowchart.193,Выбор,Ударить ногой,Kick him
+MENU.Flowchart.194,Выбор,Схватить лоток,Grab the tray
+SAY.Flowchart.266.Хлоя,,"{i}Я бежала, не разбирая дороги, пока не оказалась в холле — и только там остановилась, тяжело дыша.{/i}","{i}I ran blindly until I ended up in the lobby—and only then did I stop, gasping for air.{/i}"
+SAY.Flowchart.272.Хлоя,,{i}Я прижалась спиной к стене и заставила себя дышать медленнее.{/i},{i}I pressed my back against the wall and forced myself to slow my breathing.{/i}
+SAY.Flowchart.285.Хлоя,,"{i}Кто связал доктора? Почему я ничего не помню? И где, чёрт возьми, Ларс?{/i}\n",{i}Who tied up the doctor? Why can't I remember anything? And where the hell is Lars?{/i}\n
+SAY.Flowchart.315.Хлоя,,"{i}Но я не смогу ответить на эти вопросы, оставаясь стоять в углу…{/i}",{i}I won't get any answers standing frozen in a corner…{/i}
+SAY.Flowchart.314.Хлоя,,{i}Нужно найти хоть какую-то зацепку!{/i},{i}I need to find some kind of lead!{/i}
+SAY.Flowchart.317. ,,Хлоя перевела дыхание и заставила себя осмотреться. ,Chloe caught her breath and forced herself to look around.
+SAY.Flowchart.289.Хлоя,,{i}Холл. Свет. Люди. Здесь было тише — но не безопаснее.{/i},{i}The lobby. Lights. People. It was quieter here—but no safer.{/i}
+SAY.Flowchart.274.Хлоя,,{i}...{/i},{i}...{/i}
+SAY.Flowchart.290.Хлоя,,{i}Я вздрогнула от вибрации и посмотрела в телефон.{/i},{i}I flinched at a sudden vibration and looked down at my phone.{/i}
+SAY.Flowchart.298.Хлоя,,{i}Уведомление пришло от системного приложения…{/i},{i}The notification came from a system app…{/i}
+SAY.Flowchart.311.Хлоя,,{i}Мои сообщения отправленные Ларсу остались непрочитанными.{/i},{i}The messages I'd sent to Lars were still unread.{/i}
+SAY.Flowchart.299.Хлоя,,"{i}Ни отметки. Ни реакции. Ни малейшего сигнала, что он даже держал в руках телефон.{/i}",{i}No read receipt. No reaction. Not the slightest sign he'd even picked up his phone.{/i}
+SAY.Flowchart.300.Хлоя,,{i}Занят? Возможно. Вне доступа? Было бы логично.{/i},{i}Busy? Maybe. Out of reach? That would make sense.{/i}
+SAY.Flowchart.301.Хлоя,,{i}Но что-то внутри подсказывало: если бы хотел — ответил бы.{/i},"{i}Yet something inside told me: if he wanted to reply, he would have.{/i}"
+SAY.Flowchart.302.Хлоя,,{i}Или… он смотрит за Дарко?{/i},{i}Or… is he watching Darko?{/i}
+SAY.Flowchart.321.Хлоя,,"{i}Я быстро прошлась по холлу, заглянула в комнату съёмок и личный кабинет Ларса.{/i}","{i}I hurried through the lobby, checking the filming room and Lars's private office.{/i}"
+SAY.Flowchart.322.Хлоя,,{i}Пусто. Ни души.{/i},{i}Empty. Not a soul.{/i}
+SAY.Flowchart.347.Хлоя,,{i}...{/i},{i}...{/i}
+SAY.Flowchart.325.Хлоя,,"{i}Я знала, что в конце холла есть служебный лифт.{/i}",{i}I knew there was a service elevator at the far end of the lobby.{/i}
+SAY.Flowchart.324.Хлоя,,"{i}Возможно, у меня получится на нём подняться.{/i}",{i}Maybe I could take it upstairs.{/i}
+SAY.Flowchart.328.Хлоя,,"{i}Я подошла к лифту, но на панели не оказалось ни кнопки вызова, ни даже намёка на неё.{/i}","{i}I walked up to the elevator, only to find no call button on the panel—not even a trace of one.{/i}"
+SAY.Flowchart.329.Хлоя,,"{i}Не припоминаю, чтобы раньше для доступа требовались команды…{/i}",{i}I don't recall access ever requiring voice commands before…{/i}
+SAY.Flowchart.330.Хлоя,,"{i}Но… Может, всё проще, чем кажется? Просто спросить? {/i}",{i}Then again… maybe it's simpler than it looks? Just ask? {/i}
+SAY.Flowchart.331. ,,"Чувствуя неловкость, Хлоя произнесла вслух.","Feeling awkward, Chloe spoke aloud."
+SAY.Flowchart.332.Хлоя,,Мне нужно к Ларсу Вьера.,I need to see Lars Viera.
+SAY.Flowchart.339.Хлоя,,{i}Двери лифта неожиданно открылись.{/i},"{i}Unexpectedly, the elevator doors slid open.{/i}"
+SAY.Flowchart.340.Хлоя,,"{i}Я шагнула в лифт, но неприятный холодок уже пробежал по спине.{/i}","{i}I stepped inside, though an uneasy chill was already creeping down my spine.{/i}"
+SAY.Flowchart.350.Хлоя,,"{i}Так… Куда теперь? Я понятия не имела, на каком этаже его искать.{/i}",{i}Okay… Where now? I had no idea which floor to look for him on.{/i}
+SAY.Flowchart.358. ,,"Створки лифта сомкнулись, внутри вспыхнул мягкий потолочный свет, а следом загорелась панель управления.","The elevator doors closed, soft overhead lighting flickered on inside, and the control panel lit up."
+SAY.Flowchart.360. ,,Раздался механический голос встроенного помощника.,The mechanical voice of the built-in assistant spoke.
+SAY.Flowchart.359.Лифт Оазиса,,«Нажмите кнопку или озвучьте нужный этаж».,“Press a button or state your desired floor.”
+MENU.Flowchart.366,Выбор,Попробовать голосом или вручную?,Try voice control or manual?
+MENU.Flowchart.367,Выбор,Озвучить запрос,Speak the request
+MENU.Flowchart.368,Выбор,Перебирать все этажи вручную,Try every floor manually
+SAY.Flowchart.425.Хлоя,,"{i}Не помню, чтобы Ларс говорил что-либо про команды…{/i}",{i}I don't remember Lars ever mentioning voice commands…{/i}
+SAY.Flowchart.426.Хлоя,,"Значит, остаётся только перебирать этажи — один за другим.",So the only option is to go through the floors—one by one.
+SAY.Flowchart.430. ,,Хлоя шагнула к панели управления лифтом.,Chloe stepped up to the elevator control panel.
+SAY.Flowchart.439. ,,"Пальцы Хлои зависли над панелью. Она не знала, какой этаж ей нужен.",Chloe's fingers hovered over the panel. She had no idea which floor she needed.
+SAY.Flowchart.440. ,,Поэтому оставалось только одно — нажимать кнопки наугад.,So there was only one thing left to do—press buttons at random.
+SAY.Flowchart.376.Хлоя,,"Туда, где сейчас Ларс Вьера.",Take me to wherever Lars Viera is right now.
+SAY.Flowchart.378.Хлоя,,"{i}Надеюсь, здесь не встроен защитный протокол, который по этому запросу захлопывает двери и глушит свет.{/i}",{i}I just hope there isn't a security protocol that slams the doors shut and cuts the lights at that request.{/i}
+SAY.Flowchart.377.Хлоя,,{i}Или хотя бы Винстон не сидит за своим пультом.{/i},{i}Or at least that Winston isn't sitting behind his console.{/i}
+SAY.Flowchart.387. ,,Лифт мягко дрогнул и поплыл вверх.,The elevator gave a gentle shudder and began rising.
+SAY.Flowchart.392.Хлоя,,"{i}Послушался. Без споров, без протоколов.{/i}","{i}It obeyed. No arguments, no security protocols.{/i}"
+SAY.Flowchart.393.Хлоя,,{i}И от этого послушания мне стало только тревожнее.{/i},{i}And that compliance only made me more anxious.{/i}
+SAY.Flowchart.401.Хлоя,,"{i}Створки лифта разошлись, выпуская меня из ярко освещенной кабины в холодный полумрак коридора.{/i}","{i}The elevator doors parted, releasing me from the brightly lit cabin into the cold dimness of a corridor.{/i}"
+SAY.Flowchart.402.Хлоя,,{i}Этаж — незнакомый. Никогда ранее я не поднималась сюда.{/i},{i}An unfamiliar floor. I had never been up here before.{/i}
+SAY.Flowchart.638. ,,"Тишина нарушилась глухим, отдалённым лаем — словно предупреждением. Или ориентиром.","The silence was broken by a muffled, distant bark—like a warning. Or a beacon."
+SAY.Flowchart.641.Хлоя,,{i}Это Дарко!{/i},{i}That's Darko!{/i}
+SAY.Flowchart.642.Хлоя,,"{i}Если здесь его собака, значит, где-то рядом и Ларс!{/i}","{i}If his dog is here, Lars must be somewhere nearby too!{/i}"
+SAY.Flowchart.645. ,,"Не медля больше ни секунды, Хлоя шагнула вглубь темноты коридора.","Without wasting another second, Chloe stepped deeper into the dark corridor."
+SAY.Flowchart.659.Хлоя,,{i}Эти коридоры все одинаковые…{/i},{i}These corridors all look the same…{/i}
+SAY.Flowchart.662.Хлоя,,"{i}Не башня семейной резиденции, а лабиринт для крокодила.{/i}",{i}Less like a family residence tower and more like a maze built for a crocodile.{/i}
+SAY.Flowchart.664.Хлоя,,"{i}Но я слышала Дарко. Если он где-то здесь, то и… Ларс тоже!{/i}","{i}Still, I heard Darko. If he's somewhere around here, then… Lars is too!{/i}"
+SAY.Flowchart.667. ,,Мягкий ковёр под ногами глушил стук каблуков.,The plush carpet underfoot muffled the click of her heels.
+SAY.Flowchart.668. ,,"Шаги были чёткими, но без прежней осторожности.","Her steps were steady, stripped of their earlier caution."
+SAY.Flowchart.669. ,,"Оазис взбеленился — среагировал, как хищник на выстрел.",Oasis had gone feral—reacting like a predator at the sound of a gunshot.
+SAY.Flowchart.670. ,,Но Хлое было всё это до тошноты знакомо.,Yet all of it was sickeningly familiar to Chloe.
+SAY.Flowchart.671. ,,"Слежка. Смерти. Скандалы. Цели Винстона, обёрнутые в золото.",Surveillance. Deaths. Scandals. Winston's ambitions wrapped in gold.
+SAY.Flowchart.673. ,,"Глянцевая ширма давно слетела — а за ней оказалось не величие, а грязь.",The glossy facade had long since fallen away—revealing filth rather than grandeur beneath.
+SAY.Flowchart.674. ,,"Говорят, слава — это мечта.",They say fame is the ultimate dream.
+SAY.Flowchart.675. ,,"Те, кто в этом убеждён, просто никогда не жили на её обратной стороне.",Anyone who believes that has simply never lived on its flip side.
+SAY.Flowchart.676. ,,"В изнанке, где имена не принадлежат тебе, где лица — товар, а чувства — постобработка.","On the underside, where names don't belong to you, faces are merchandise, and feelings are post-production."
+SAY.Flowchart.677. ,,"Хлоя тоже раньше думала, что счастье в востребованности. Что узнаваемость — это признание.",Chloe used to think happiness meant being in demand. That recognition meant validation.
+SAY.Flowchart.678. ,,А теперь её имя пережёвывали новостные заголовки.,Now her name was being chewed up by news headlines.
+SAY.Flowchart.679. ,,"И всё, чего она хотела, — это исчезнуть. Для них.",And all she wanted was to disappear. To vanish from their sight.
+SAY.Flowchart.680. ,,Чтобы все забыли. Утихли. Оставили её в покое.,So everyone would forget. Quiet down. Leave her alone.
+SAY.Flowchart.450. ,,"Двери лифта открылись, и Хлоя шагнула в длинный коридор.","The elevator doors opened, and Chloe stepped into a long corridor."
+SAY.Flowchart.533. ,,"Высокие потолки, деревянные панели на стенах и бесконечные арки, уходящие вглубь.","Soaring ceilings, wood-paneled walls, and endless arches receding into the distance."
+SAY.Flowchart.525. ,,"По обеим сторонам висели огромные полотна: ночные города, абстрактные узоры, лица.","Huge canvases hung along both sides: nocturnal cities, abstract patterns, faces."
+SAY.Flowchart.526. ,,"Казалось, они провожали её взглядами из полумрака.",They seemed to follow her with their eyes out of the gloom.
+SAY.Flowchart.528.Хлоя,,"{i}Галерея. Я и забыла, что здесь есть такое место.{/i}",{i}The gallery. I'd forgotten this place even existed.{/i}
+SAY.Flowchart.530.Хлоя,,{i}Идеально. Просто идеально.{/i},{i}Perfect. Just perfect.{/i}
+SAY.Flowchart.531.Хлоя,,"{i}Если я и найду здесь Ларса, то только в виде одного из этих портретов.{/i}","{i}If I do find Lars in here, it'll only be as one of these portraits.{/i}"
+SAY.Flowchart.524. ,,"Хлоя медленно пошла вперед, вслушиваясь в тишину.","Chloe walked slowly forward, listening closely to the silence."
+SAY.Flowchart.534. ,,Каждый её шаг гулко отдавался в пустом зале.,Every step echoed hollowly across the empty hall.
+SAY.Flowchart.532.Хлоя,,"{i}Пусто. Ни шороха, ни шагов, ни знакомого силуэта..{/i}","{i}Empty. Not a rustle, not a footstep, not a familiar silhouette..{/i}"
+SAY.Flowchart.535.Хлоя,,{i}Только лязг моих собственных каблуков..{/i},{i}Nothing but the clack of my own heels..{/i}
+SAY.Flowchart.536. ,,"Она постояла ещё пару секунд, всматриваясь в темноту под арками, но та была абсолютно пустой.","She lingered for a couple more seconds, peering into the shadows beneath the arches, but it was completely deserted."
+SAY.Flowchart.537. ,,"Тяжело вздохнув, Хлоя развернулась и направилась обратно к лифту.","Letting out a heavy sigh, Chloe turned around and headed back toward the elevator."
+SAY.Flowchart.519. ,,"Двери лифта открылись, и Хлоя снова оказалась в шумном, ярко освещенном Холле.","The elevator doors slid open, and Chloe found herself back in the noisy, brightly lit Lobby."
+SAY.Flowchart.516.Хлоя,,{i}Холл… Я снова здесь.{/i},{i}The lobby… I'm back here again.{/i}
+SAY.Flowchart.517.Хлоя,,{i}Зачем я сюда вернулась?{/i},{i}Why did I come back down?{/i}
+SAY.Flowchart.518.Хлоя,,"{i}Люди, свет, чужие взгляды… И ни одного ответа. Мне нужно найти его, а не стоять здесь.{/i}","{i}People, bright lights, prying eyes… And not a single answer. I need to find him, not stand around here.{/i}"
+SAY.Flowchart.446. ,,Хлоя раздраженно выдохнула и подошла к панели управления лифта.,Chloe exhaled in frustration and walked back to the elevator control panel.
+SAY.Flowchart.486. ,,Пустой ресторан.,An empty restaurant.
+SAY.Flowchart.488. ,,"Столы, накрытые белоснежными скатертями, ждали гостей, которых сегодня не будет.",Tables draped in snow-white cloths awaited guests who wouldn't be coming tonight.
+SAY.Flowchart.487. ,,В воздухе витал запах увядших цветов.,The scent of wilted flowers hung in the air.
+SAY.Flowchart.490.Хлоя,,{i}Идеальное место для свидания.{/i},{i}The perfect spot for a date.{/i}
+SAY.Flowchart.491.Хлоя,," {i}И идеальное место, чтобы напиться в одиночестве.{/i}", {i}And the perfect spot to get drunk all alone.{/i}
+SAY.Flowchart.493.Хлоя,,{i}Но я ищу не пьяного наследника. Я ищу Ларса.{/i},"{i}I'm not looking for a drunken heir, though. I'm looking for Lars.{/i}"
+SAY.Flowchart.494. ,,"Хлоя нехотя вернулась к панели управления, чтобы выбрать следующий этаж.","Reluctantly, Chloe returned to the control panel to pick the next floor."
+SAY.Flowchart.501. ,,"Створки лифта разошлись, выпуская Хлою из ярко освещенной кабины в холодный полумрак коридора.","The elevator doors parted, releasing Chloe from the brightly lit cabin into the cold dimness of a corridor."
+SAY.Flowchart.448.Хлоя,,{i}Этаж — незнакомый. Никогда ранее я не поднималась сюда.{/i},{i}An unfamiliar floor. I had never been up here before.{/i}
+SAY.Flowchart.505. ,,"Тишина нарушилась глухим, отдалённым лаем — словно предупреждением. Или ориентиром.","The silence was broken by a muffled, distant bark—like a warning. Or a beacon."
+SAY.Flowchart.503.Хлоя,,"{i}Это Дарко! Я знала, что не ошиблась.{/i}",{i}That's Darko! I knew I wasn't mistaken.{/i}
+SAY.Flowchart.504.Хлоя,,"{i}Если здесь его собака, значит, где-то рядом и Ларс!{/i}","{i}If his dog is here, Lars must be somewhere nearby too!{/i}"
+SAY.Flowchart.502. ,,"Не медля больше ни секунды, Хлоя шагнула вглубь темноты коридора.","Without wasting another second, Chloe stepped deeper into the dark corridor."
+SAY.Flowchart.449. ,,"Этаж, где рождались все секреты Оазиса.",The floor where all of Oasis's secrets were born.
+SAY.Flowchart.479. ,,"Архивы. Серверные. Здесь шумело электричество, заставляя виски сжиматься.","Archives. Server rooms. Electricity hummed here, making her temples throb."
+SAY.Flowchart.480.Хлоя,,"{i}Слишком много цифр. Слишком много грязи, которую Винстон так тщательно пытается отмыть.{/i}",{i}Too many numbers. Too much dirt that Winston tries so hard to launder.{/i}
+SAY.Flowchart.478.Хлоя,,{i}Но живых людей здесь нет. Только файлы. И жужжание.{/i},"{i}No living souls here, though. Just files. And that buzzing.{/i}"
+SAY.Flowchart.481. ,,"Хлоя поежилась и вернулась к панели управления, чтобы выбрать следующий этаж.",Chloe shivered and returned to the control panel to select the next floor.
+SAY.Flowchart.453. ,,"Лифт даже не дрогнул. Табло лишь мигнуло, сбрасывая запрос.","The elevator didn't even budge. The display merely blinked, clearing the request."
+SAY.Flowchart.454.Хлоя,,{i}Ну да. Логично. Я же уже здесь.{/i},{i}Right. Makes sense. I'm already on this floor.{/i}
+SAY.Flowchart.456.Хлоя,,{i}Глупее ситуации не придумаешь. Трачу время на саму себя.{/i},{i}Couldn't ask for a dumber situation. Wasting time on myself.{/i}
+SAY.Flowchart.464.Хлоя,,{i}Какой бы этаж выбрать следующим...{/i},{i}Which floor should I pick next...{/i}
+SAY.Flowchart.698. ,,В дальнем конце коридора показалась пара грузных силуэтов — в форме службы безопасности. ,"At the far end of the corridor, a pair of hulking silhouettes appeared—dressed in security uniforms."
+SAY.Flowchart.700. ,,"Двое мужчин негромко переговаривались, оперевшись о стену неподалёку от закрытой двери.","Two men were speaking in low voices, leaning against the wall near a closed door."
+SAY.Flowchart.713.Хлоя,,{i}Слежка за Ларсом?{/i},{i}Keeping watch over Lars?{/i}
+SAY.Flowchart.701. ,,"Увидев меня, оба замолчали. Взгляды красноречиво намекали: мне не рады.","Seeing me, both fell silent. Their gazes made it abundantly clear: I wasn't welcome."
+SAY.Flowchart.710.Дарек,,"Чего тебе, пиарщица?","What do you want, PR girl?"
+SAY.Flowchart.696.Хлоя,,Мне нужно к Ларсу.,I need to see Lars.
+SAY.Flowchart.704.Дарек,,Сказано никого не впускать.,Orders are not to let anyone in.
+SAY.Flowchart.707.Хлоя,,{i}Мне в любом случае нужно вломиться туда.{/i},{i}I have to force my way in there no matter what.{/i}
+SAY.Flowchart.733.Хлоя,,"Об этом никто не узнает, а я запомню вашу добрую волю.","Nobody will find out about this, and I'll remember your goodwill."
+SAY.Flowchart.734.Хлоя,,"Всё-таки Вьера-младший — мой клиент и сын того, кто вам оплачивает оклад.","After all, Viera Jr. is my client—and the son of the man who pays your salary."
+SAY.Flowchart.799.Хлоя,,Такие поступки редко забываются. Особенно когда дело касается семьи. ,Favors like that aren't easily forgotten. Especially when family is involved.
+SAY.Flowchart.735. ,,"Повисла напряженная пауза. Дарко молчал, и от этого молчания по спине пробежал холодок.","A tense silence hung in the air. Darko didn't make a sound, and that quiet sent a chill down her spine."
+SAY.Flowchart.743.Дарек,,Ладно... Только ведите себя тихо.,Fine... Just keep it quiet.
+SAY.Flowchart.738.Дарек,,Эти штучки со мной не прокатят.,Those tricks won't work on me.
+SAY.Flowchart.756.Хлоя,,"Мы уже имели честь сталкиваться лбами, и вы не остались в выигрыше.","We've already had the pleasure of clashing once, and you didn't come out on top."
+SAY.Flowchart.759.Дарек,,"В этот раз останемся, уж поверь.","This time we will, trust me."
+SAY.Flowchart.761.Хлоя,,Правда? ,Oh yeah?
+SAY.Flowchart.800. ,,"Повисла напряженная пауза. Дарко молчал, и от этого молчания по спине пробежал холодок.","A tense silence hung in the air. Darko didn't make a sound, and that quiet sent a chill down her spine."
+SAY.Flowchart.766.Дарек,,Ладно... Только ведите себя тихо.,Fine... Just keep it quiet.
+SAY.Flowchart.770.Дарек,,"Если это угроза, тебе лучше развернуться и уйти","If that's a threat, you'd better turn around and walk away"
+MENU.Flowchart.722,Выбор,Я решила попробовать...,I decided to try...
+MENU.Flowchart.723,Выбор,По-хорошему,The nice way
+MENU.Flowchart.724,Выбор,По-плохому,The hard way
+SAY.Flowchart.819. ,,Раздался резкий щелчок двери.,A sharp click echoed from the door.
+SAY.Flowchart.825. ,,"Дверь открылась и вместе с ней в коридор выплеснулся свет — белый, студийный, чужой. ","The door swung open, and with it, light spilled out into the corridor—white, studio-bright, alien. "
+SAY.Flowchart.793. ,,"Свет ударил по глазам, на мгновение ослепив.","The glare struck her eyes, blinding her for an instant."
+SAY.Flowchart.826. ,,Когда зрение вернулось Хлоя увидела Ларса — и на секунду всё остальное перестало существовать.,"When her vision cleared, Chloe saw Lars—and for a second, everything else ceased to exist."
+SAY.Flowchart.833. ,,"Скучающее выражение на лице наследника исчезло, как только он её увидел.",The bored expression on the heir's face vanished the moment he laid eyes on her.
+SAY.Flowchart.834.Ларс,,Хлоя…,Chloe…
+SAY.Flowchart.835. ,,"Имя прозвучало как пароль. И мир вернулся — резко, целиком.",His voice sounded like a password. And the world snapped back—sharp and whole.
+SAY.Flowchart.837. ,,"За спиной Ларса, в глубине зала, можно было разглядеть ряды кресел и объективы. Много объективов.","Behind Lars, deep inside the hall, rows of seats and lenses came into view. Dozens of lenses."
+SAY.Flowchart.838. ,,"Десятки папарацци, сидевших в конференц-зале, направили на Хлою объективы своих камер.",Scores of paparazzi seated in the conference hall aimed their camera lenses straight at Chloe.
+SAY.Flowchart.846.Хлоя,,{i}Залп из вспышек и щелчков затвора полетел прямо в меня.{/i},{i}A barrage of flashes and shutter clicks fired right at me.{/i}
+SAY.Flowchart.845.Хлоя,,"{i}Я поняла, что проводилась какая-то пресс-конференция, на которую меня, как пиар-агента, не пригласили.{/i}","{i}I realized a press conference was underway—one I, as his PR agent, hadn't been invited to.{/i}"
+SAY.Flowchart.848.Хлоя,,{i}Но почему…{/i},{i}But why…{/i}
+SAY.Flowchart.847.Хлоя,,"{i}Мысль оборвалась на полуслове. В глазах потемнело, и мне стало нехорошо — до дурноты, до ватных ног.{/i}","{i}The thought broke off mid-sentence. Darkness crept into my vision, and a wave of sickness hit me—nausea, knees turning to jelly.{/i}"
+MENU.Flowchart.868,Выбор,Эпизод завершён,Episode Complete
+MENU.Flowchart.869,Выбор,Выход из игры,Exit Game
+MENU.Flowchart.967,Выбор,Выберите язык,Select Language
+MENU.Flowchart.968,Выбор,Русский,Russian
+MENU.Flowchart.969,Выбор,Английский,English
+CHARACTER.Хлоя,,Хлоя,Chloe
+CHARACTER.Ларс,,Ларс,Lars
+CHARACTER.Дарек,,Дарек,Darek
+CHARACTER.Лифт Оазиса,,Лифт Оазиса,Oasis Elevator
+CHARACTER. ,, , 
+CHARACTER.Доктор,,Доктор,Doctor
